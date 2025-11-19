@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Tipo de Cambio - Banco de Guatemala</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Consulta de Tipo de Cambio</h1>
+        <p>Banco de Guatemala</p>
+    </header>
+
+    <div class="container">
+        <div class="left-column">
+            <section class="tipo-cambio-section">
+                <h2>Tipo de Cambio del Dia</h2>
+                <div class="resultado-consulta" id="resultadoConsulta">
+                    <p class="info-text">Presione el boton para consultar el tipo de cambio actual</p>
+                </div>
+                <button class="btn-consultar" id="btnConsultar">Consultar Tipo de Cambio</button>
+            </section>
+
+            <section class="calculadora-section">
+                <h2>Calculadora de Conversion</h2>
+                <div class="conversion-box">
+                    <div class="input-group">
+                        <label for="inputDolares">Dolares (USD)</label>
+                        <input type="number" id="inputDolares" placeholder="0.00" step="0.01" min="0">
+                    </div>
+                    <div class="conversion-symbol">=</div>
+                    <div class="input-group">
+                        <label for="outputQuetzales">Quetzales (GTQ)</label>
+                        <input type="number" id="outputQuetzales" placeholder="0.00" readonly>
+                    </div>
+                </div>
+                <div class="conversion-box">
+                    <div class="input-group">
+                        <label for="inputQuetzales">Quetzales (GTQ)</label>
+                        <input type="number" id="inputQuetzales" placeholder="0.00" step="0.01" min="0">
+                    </div>
+                    <div class="conversion-symbol">=</div>
+                    <div class="input-group">
+                        <label for="outputDolares">Dolares (USD)</label>
+                        <input type="number" id="outputDolares" placeholder="0.00" readonly>
+                    </div>
+                </div>
+                <p class="nota-calculadora" id="notaCalculadora">Use el tipo de cambio mas reciente consultado</p>
+            </section>
+        </div>
+
+        <div class="right-column">
+            <section class="historial-section">
+                <div class="historial-header-section">
+                    <h2>Historial de Consultas</h2>
+                    <div class="reloj-tiempo-real" id="relojTiempoReal">
+                        <div class="reloj-fecha" id="relojFecha"></div>
+                        <div class="reloj-hora" id="relojHora"></div>
+                    </div>
+                </div>
+                <div class="historial-container" id="historialContainer">
+                    <p class="info-text">No hay consultas realizadas todavia</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
